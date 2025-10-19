@@ -1,0 +1,184 @@
+/* Define o estilo base para o corpo da página */
+body {
+    margin: 0; /* Remove margens padrão do navegador */
+    font-family: 'Segoe UI', sans-serif; 
+    background-color: #1e1e1e; 
+    color: #fff; 
+}
+  
+/* Estiliza o cabeçalho da página */
+header {
+    background-color: #ff6600; 
+    padding: 20px; /* Espaçamento interno */
+    display: flex; /* Usa flexbox para alinhamento */
+    align-items: center; /* Alinha verticalmente os itens */
+    justify-content: center; /* Centraliza o conteúdo horizontalmente */
+    position: relative; /* Permite posicionar o ícone de forma absoluta dentro do header */
+}
+
+/* Estilo do título dentro do header */
+header h1 {
+    margin: 0; 
+    font-size: 2em; 
+    text-transform: uppercase; /* Deixa todas as letras maiúsculas */
+}
+
+/* Estilo do ícone à esquerda no header */
+.icon {
+    position: absolute; /* Permite posicionar de forma absoluta no header */
+    left: 20px; /* Distância da borda esquerda */
+    width: 60px; 
+    height: auto; /* Altura automática para manter proporção */
+}
+
+/* Estilo da seção do banner */
+.banner {
+    display: flex; /* Usa flexbox */
+    align-items: center; /* Alinha verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    width: 1080 px; 
+}
+
+/* Container geral das seções da página */
+.container {
+    padding: 20px; /* Espaçamento interno */
+    max-width: 1000px; /* Largura máxima do conteúdo */
+    margin: auto; /* Centraliza horizontalmente */
+}
+
+/* Seção 'sobre nós' */
+.sobre {
+    margin-bottom: 40px; /* Espaço inferior */
+}
+
+/* Estilo dos títulos das seções 'sobre' e 'contato' */
+.sobre h2,
+.contato h2 {
+    color: #ff6600; 
+}
+
+/* Parágrafos da seção 'sobre' */
+.sobre p {
+    font-size: 1.1em; /* Tamanho da fonte */
+    line-height: 1.6em; /* Espaçamento entre linhas */
+}
+
+/* Estilo da imagem da barca */
+.imagem-barca {
+    display: block; /* Elemento de bloco */
+    margin: 20px auto; /* Centraliza horizontalmente com margem */
+    width: 70%; 
+    height: 70%; 
+    max-width: 850px; 
+    border-radius: 10px; /* Bordas arredondadas */
+    box-shadow: 0 0 15px #000; /* Sombra ao redor */
+}
+
+/* Seção de barcas de churrasco */
+.barcas {
+    background-color: #1e1e1e; 
+    padding: 40px 20px; /* Espaçamento interno */
+    color: #fff; 
+    text-align: center; 
+}
+
+/* Título da seção 'Barcas' */
+.barcas h2 {
+    color: #ff6600; 
+    font-size: 2em; /* Tamanho da fonte */
+    margin-bottom: 10px; /* Espaço inferior */
+    text-transform: uppercase; /* Letras maiúsculas */
+}
+
+/* Descrição das barcas */
+.descricao-geral {
+    font-size: 1.1em; /* Tamanho da fonte */
+    margin-bottom: 30px; /* Espaço inferior */
+    line-height: 1.5; /* Espaçamento entre linhas */
+    color: #ddd; }
+
+/* Lista de barcas (cards lado a lado) */
+.barca-lista {
+    display: flex; /* Flexbox para alinhar lado a lado */
+    justify-content: center; 
+    gap: 50px; /* Espaçamento entre os cards */
+    flex-wrap: wrap; /* Permite quebra de linha em telas pequenas */
+}
+/* Estilo individual de cada barca */
+.barca {
+    background-color: #2c2c2c; 
+    padding: 20px; /* Espaçamento interno */
+    border-radius: 10px; /* Bordas arredondadas */
+    width: 220px; 
+    box-shadow: 0 0 10px rgba(0,0,0,0.5); /* Sombra */
+    transition: transform 0.3s ease; /* Animação suave ao passar o mouse */
+}
+
+/* Efeito de zoom quando passa o mouse */
+.barca:hover {
+    transform: scale(1.05); /* Aumenta o tamanho */
+}
+
+/* Título de cada barca */
+.barca h3 {
+    color: #ff6600; 
+    font-size: 1.3em; 
+    margin-bottom: 10px; /* Espaço inferior */
+}
+
+/* Texto das barcas */
+.barca p {
+    font-size: 1.1em; /* Tamanho da fonte */
+    color: #ccc; 
+}
+
+/* Imagem dentro da barca */
+.barca img {
+    display: block; /* Elemento de bloco */
+    margin: 0 auto 15px auto; /* Centraliza imagem */
+    width: 100%; /* Ocupa toda a largura do card */
+    border-radius: 8px; /* Bordas arredondadas */
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3); /* Sombra */
+}
+
+/* Seção de contato */
+.contato {
+    background-color: #2c2c2c; 
+    padding: 20px; 
+    border-radius: 10px; /* Bordas arredondadas */
+}
+
+/* Texto dentro da seção contato */
+.contato p {
+    margin: 10px 0; /* Espaço superior e inferior */
+    font-size: 1.1em; /* Tamanho da fonte */
+}
+
+/* Destaque para o número do WhatsApp */
+.whatsapp {
+    color: #25D366; /* Cor verde do WhatsApp */
+    font-weight: bold; /* Negrito */
+}
+
+/* Rodapé do site */
+footer {
+    text-align: center; 
+    padding: 10px; /* Espaçamento interno */
+    background-color: #111; 
+    font-size: 0.9em; /* Fonte um pouco menor */
+    color: #aaa; }
+
+/* Estilo para telas pequenas (responsividade) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5em; /* Diminui o tamanho da fonte no header */
+    }
+
+    .container {
+        padding: 10px; /* Reduz o padding para ocupar menos espaço */
+    }
+}
+
+
+
+
